@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Renath &amp; Sithara | Wedding Invitation</title>
+  <meta name="description" content="You are invited to the wedding of Renath &amp; Sithara. Find the schedule, venue, and photos here.">
+  <meta name="theme-color" content="#F4EBDB">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Renath &amp; Sithara | Wedding Invitation">
+  <meta property="og:description" content="You are invited to celebrate our wedding. Schedule, venue and photos inside.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238F6F45'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFF7E6' font-family='serif'%3E%26amp%3B%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <script>
+    document.documentElement.classList.add('js');
+    // Safety net: if the main script fails to start, never leave visitors stuck on the splash screen.
+    setTimeout(function () {
+      if (window.__weddingBooted) return;
+      document.documentElement.classList.add('is-ready');
+      var s = document.getElementById('splash'); if (s) s.remove();
+    }, 6500);
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===================== SPLASH SCREEN (two butterflies -> heart) ===================== -->
+  <div class="splash" id="splash" role="presentation">
+    <svg class="bfs" viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+      <defs>
+        <!-- one wing pair (right side); the left side is the same shape mirrored -->
+        <g id="wings">
+          <path d="M3 -6 C 8 -32, 30 -60, 52 -51 C 71 -43, 62 -14, 40 -4 C 28 1, 12 2, 3 0 Z"/>
+          <path d="M3 2 C 20 3, 40 8, 42 27 C 44 43, 22 47, 12 31 C 6 21, 3 12, 3 2 Z"/>
+        </g>
+        <linearGradient id="gw-l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EBD8AC"/><stop offset="1" stop-color="#C9A86C"/></linearGradient>
+        <linearGradient id="gw-r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2E2BE"/><stop offset="1" stop-color="#D2B073"/></linearGradient>
+        <linearGradient id="g-heart" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D9B877"/><stop offset="1" stop-color="#C2A068"/></linearGradient>
+        <radialGradient id="g-glow"><stop offset="0" stop-color="#E6D2A4" stop-opacity=".5"/><stop offset="1" stop-color="#E6D2A4" stop-opacity="0"/></radialGradient>
+      </defs>
+
+      <g transform="translate(200 150)">
+        <circle class="sp-glow" r="92" fill="url(#g-glow)"/>
+        <circle class="sp-ring" r="44" fill="none" stroke="#C2A068" stroke-width="1.2"/>
+
+        <!-- left butterfly -->
+        <g class="bf bf--l"><g class="bf__x"><g class="bf__y"><g class="bf__aim"><g class="bf__merge">
+          <g class="bf__flap"><use href="#wings" fill="url(#gw-l)"/><use href="#wings" fill="url(#gw-l)" transform="scale(-1 1)"/></g>
+          <ellipse rx="2.6" ry="15" cy="-1" fill="#826239"/>
+          <path d="M0 -15 C -3 -26, -9 -32, -14 -34 M0 -15 C 3 -26, 9 -32, 14 -34" fill="none" stroke="#826239" stroke-width="1.1" stroke-linecap="round"/>
+        </g></g></g></g></g>
+
+        <!-- right butterfly -->
+        <g class="bf bf--r"><g class="bf__x"><g class="bf__y"><g class="bf__aim"><g class="bf__merge">
+          <g class="bf__flap"><use href="#wings" fill="url(#gw-r)"/><use href="#wings" fill="url(#gw-r)" transform="scale(-1 1)"/></g>
+          <ellipse rx="2.6" ry="15" cy="-1" fill="#826239"/>
+          <path d="M0 -15 C -3 -26, -9 -32, -14 -34 M0 -15 C 3 -26, 9 -32, 14 -34" fill="none" stroke="#826239" stroke-width="1.1" stroke-linecap="round"/>
+        </g></g></g></g></g>
+
+        <!-- the heart they become -->
+        <g class="heart"><g class="heart__pop"><g class="heart__beat">
+          <path d="M0 40 C -56 6, -54 -36, -27 -38 C -13 -39, -3 -30, 0 -19 C 3 -30, 13 -39, 27 -38 C 54 -36, 56 6, 0 40 Z" fill="url(#g-heart)"/>
+        </g></g></g>
+      </g>
+    </svg>
+    <button class="splash__skip" id="splash-skip" type="button">Skip</button>
+  </div>
+
+  <a class="skip-link" href="#invitation">Skip to content</a>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" data-hero-bg></div>
+      <div class="hero__overlay"></div>
+      <svg class="hero__mandala" viewBox="-200 -200 400 400" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width=".7" id="mandala"></g>
+      </svg>
+      <div class="petals" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-bind="invitation.eyebrow">You are invited</p>
+        <h1 class="hero__names">
+          <span data-bind="groom.name">Renath</span>
+          <span class="amp" aria-hidden="true">&amp;</span>
+          <span data-bind="bride.name">Sithara</span>
+        </h1>
+        <p class="hero__sub">are getting married</p>
+        <div class="hero__divider" aria-hidden="true"><i></i></div>
+        <p class="hero__date" data-bind="display.dateLong"></p>
+        <p class="hero__place" data-bind="venue.city"></p>
+        <a href="#details" class="btn btn--gold">Save the date</a>
+      </div>
+
+      <a class="hero__scroll" href="#invitation" aria-label="Scroll to invitation"><span></span></a>
+    </section>
+
+    <!-- ===================== INVITATION ===================== -->
+    <section class="section section--cream" id="invitation">
+      <div class="container invitation">
+        <p class="eyebrow reveal" data-bind="invitation.eyebrow"></p>
+        <h2 class="section-title reveal" data-bind="invitation.heading"></h2>
+        <div class="ornament reveal"><i></i></div>
+        <div class="invitation__text reveal" id="invitation-text"></div>
+        <p class="invitation__sign reveal" data-bind="invitation.signature"></p>
+      </div>
+    </section>
+
+    <!-- ===================== COUPLE ===================== -->
+    <section class="section" id="couple">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Meet the couple</p>
+          <h2 class="section-title">Two hearts, one story</h2>
+          <div class="ornament"><i></i></div>
+        </header>
+
+        <figure class="couple-photo reveal" id="couple-photo">
+          <div class="couple-photo__frame">
+            <img alt="" width="1200" height="800" loading="lazy" decoding="async">
+            <div class="couple-photo__empty" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>
+              <span>Our photograph</span><em>coming soon</em>
+            </div>
+          </div>
+          <figcaption class="couple-photo__cap"><span data-bind="groom.name"></span> <em>&amp;</em> <span data-bind="bride.name"></span></figcaption>
+        </figure>
+
+        <div class="couple">
+          <article class="person reveal" id="groom-card">
+            <p class="person__role" data-bind="groom.role"></p>
+            <h3 class="person__name" data-bind="groom.fullName"></h3>
+            <p class="person__parents" data-bind="groom.parents"></p>
+            <p class="person__about" data-bind="groom.about"></p>
+          </article>
+
+          <div class="couple__amp reveal" aria-hidden="true">&amp;</div>
+
+          <article class="person reveal" id="bride-card" style="--d:120ms">
+            <p class="person__role" data-bind="bride.role"></p>
+            <h3 class="person__name" data-bind="bride.fullName"></h3>
+            <p class="person__parents" data-bind="bride.parents"></p>
+            <p class="person__about" data-bind="bride.about"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DATE / TIME / VENUE ===================== -->
+    <section class="section section--cream" id="details">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Save the date</p>
+          <h2 class="section-title">The big day</h2>
+          <div class="ornament"><i></i></div>
+        </header>
+
+        <div class="voucher-wrap reveal">
+          <div class="voucher" id="voucher" role="button" tabindex="0" aria-expanded="false" aria-controls="voucher-inside" aria-label="Event voucher. Press to open it and see the date, time and venue.">
+            <div class="voucher__stage">
+
+              <!-- inner panel: folded up behind the cover, unfolds downward -->
+              <div class="vc__inside" id="voucher-inside">
+                <div class="vc__paper">
+                  <div class="vc__content">
+                    <p class="vc__eyebrow vc__in vc__in--1">Save the date</p>
+
+                    <div class="vc__row vc__in vc__in--2">
+                      <p class="vc__day" data-bind="display.day"></p>
+                      <span class="vc__rule" aria-hidden="true"></span>
+                      <div class="vc__meta">
+                        <p class="vc__weekday" data-bind="display.weekday"></p>
+                        <p class="vc__month" data-bind="display.month"></p>
+                        <p class="vc__year" data-bind="display.year"></p>
+                      </div>
+                    </div>
+
+                    <div class="vc__details vc__in vc__in--3">
+                      <div class="vc__detail">
+                        <span class="vc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/></svg></span>
+                        <div class="vc__text">
+                          <p class="vc__label">Time</p>
+                          <p class="vc__value" data-bind="display.time"></p>
+                        </div>
+                      </div>
+                      <span class="vc__vrule" aria-hidden="true"></span>
+                      <div class="vc__detail">
+                        <span class="vc__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
+                        <div class="vc__text">
+                          <p class="vc__label">Venue</p>
+                          <p class="vc__value" data-bind="venue.name"></p>
+                          <p class="vc__sub" data-bind="venue.city"></p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <span class="vc__perf" aria-hidden="true"></span>
+                  <span class="vc__shade" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <!-- cover: the closed voucher -->
+              <div class="vc__cover">
+                <p class="vc__cover-eyebrow">You are invited</p>
+                <p class="vc__mono" data-monogram>R &amp; S</p>
+                <p class="vc__cover-names"><span data-bind="groom.name"></span> <em>&amp;</em> <span data-bind="bride.name"></span></p>
+                <span class="vc__orn" aria-hidden="true"><i></i></span>
+                <p class="vc__tap"><span>Tap to open</span><i aria-hidden="true"></i></p>
+              </div>
+
+              <span class="vc__seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z"/></svg></span>
+              <span class="vc__notch vc__notch--l" aria-hidden="true"></span>
+              <span class="vc__notch vc__notch--r" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p class="voucher__hint" id="voucher-hint" aria-live="polite"><span>Tap the voucher to open it</span></p>
+        </div>
+
+
+        <p class="dresscode reveal" id="dresscode" hidden>Dress code &middot; <span data-bind="dressCode"></span></p>
+
+        <div class="detail-actions reveal">
+          <button type="button" class="btn btn--outline" id="btn-ics">Add to calendar (.ics)</button>
+          <a class="btn btn--outline" id="btn-gcal" target="_blank" rel="noopener">Google Calendar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SCHEDULE ===================== -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Celebrations</p>
+          <h2 class="section-title">Wedding schedule</h2>
+          <div class="ornament"><i></i></div>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="section section--cream" id="gallery">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Moments</p>
+          <h2 class="section-title">Our gallery</h2>
+          <div class="ornament"><i></i></div>
+          <p class="hashtag" id="hashtag" hidden></p>
+        </header>
+        <ul class="gallery" id="gallery-grid"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== VIDEO ===================== -->
+    <section class="section" id="video" hidden>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" id="video-eyebrow">Our story</p>
+          <h2 class="section-title" id="video-title">A little film for you</h2>
+          <div class="ornament"><i></i></div>
+          <p class="section-lead" id="video-lead" hidden></p>
+        </header>
+        <div class="film reveal" id="film"></div>
+      </div>
+    </section>
+
+    <!-- ===================== COUNTDOWN ===================== -->
+    <section class="section section--dark countdown" id="countdown">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Counting down</p>
+          <h2 class="section-title">Until we say "I do"</h2>
+          <div class="ornament"><i></i></div>
+        </header>
+
+        <div class="count reveal" id="count" role="timer" aria-live="off">
+          <div class="count__item"><span class="count__num" data-unit="days">00</span><span class="count__label">Days</span></div>
+          <div class="count__item"><span class="count__num" data-unit="hours">00</span><span class="count__label">Hours</span></div>
+          <div class="count__item"><span class="count__num" data-unit="minutes">00</span><span class="count__label">Minutes</span></div>
+          <div class="count__item"><span class="count__num" data-unit="seconds">00</span><span class="count__label">Seconds</span></div>
+        </div>
+        <p class="count__done" id="count-done" hidden></p>
+      </div>
+    </section>
+
+    <!-- ===================== LOCATION ===================== -->
+    <section class="section" id="location">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Getting there</p>
+          <h2 class="section-title" id="loc-title">The venue</h2>
+          <div class="ornament"><i></i></div>
+        </header>
+
+        <div class="loc-tabs reveal" id="loc-tabs" role="tablist" aria-label="Choose a venue" hidden></div>
+
+        <div class="location">
+          <div class="location__info reveal">
+            <h3 id="loc-name"></h3>
+            <p class="location__address" id="loc-address"></p>
+            <ul class="location__notes" id="venue-notes"></ul>
+            <div class="location__actions">
+              <a class="btn btn--wine" id="btn-directions" target="_blank" rel="noopener">Get directions</a>
+              <a class="btn btn--outline" id="btn-openmap" target="_blank" rel="noopener">Open in Google Maps</a>
+            </div>
+          </div>
+          <div class="location__map reveal" style="--d:120ms">
+            <iframe id="map" title="Map showing the wedding venue" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== FAMILY REGARDS ===================== -->
+    <section class="section regards" id="regards" hidden>
+      <div class="container container--narrow">
+        <header class="section-head reveal">
+          <p class="eyebrow" id="regards-eyebrow">With love &amp; gratitude</p>
+          <h2 class="regards__title" id="regards-title">With warm regards</h2>
+          <div class="ornament"><i></i></div>
+        </header>
+        <div class="regards__message reveal" id="regards-message"></div>
+        <div class="regards__families reveal" id="regards-families"></div>
+        <p class="regards__closing reveal" id="regards-closing" hidden></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__monogram" data-monogram>R &amp; S</p>
+      <p class="footer__names"><span data-bind="groom.name"></span> <em>&amp;</em> <span data-bind="bride.name"></span></p>
+      <p class="footer__date" data-bind="display.dateShort"></p>
+      <div class="footer__rule" aria-hidden="true"></div>
+      <p class="footer__credit">&copy; 2026 All Rights Reserved | Designed &amp; Developed by <span id="developer-credit">[YOUR NAME]</span></p>
+    </div>
+  </footer>
+
+  <!-- ===================== BACKGROUND MUSIC ===================== -->
+  <button class="music" id="music-toggle" type="button" aria-pressed="false" aria-label="Play background music">
+    <span class="music__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="music__label">Play music</span>
+  </button>
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__btn lightbox__close" type="button" aria-label="Close">&times;</button>
+    <button class="lightbox__btn lightbox__nav lightbox__prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <figure class="lightbox__stage">
+      <img class="lightbox__img" alt="">
+      <figcaption><span class="lightbox__caption"></span><span class="lightbox__count"></span></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__nav lightbox__next" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <noscript><p class="noscript">Please enable JavaScript to see the full invitation.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
