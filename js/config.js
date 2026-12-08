@@ -101,14 +101,14 @@ window.WEDDING_CONFIG = {
     },
     {
       title: "Wedding Ceremony",
-      start: "2026-12-31T11:00:00+05:30", // TIME IS A PLACEHOLDER
+      start: "2026-12-31T10:30:00+05:30", // TIME IS A PLACEHOLDER
       venue: "Infant Jesus Church, Ranni",
       description:
         "The sacred ceremony, followed by blessings and the families' greetings.",
     },
     {
       title: "Wedding Reception",
-      start: "2026-12-31T12:30:00+05:30", // TIME IS A PLACEHOLDER
+      start: "2026-12-31T01:00:00+05:30", // TIME IS A PLACEHOLDER
       venue: "Mar Athanasius Marthoma Auditorium & Convention Nagar, Ranni",
       description: "A happy feast showering joy, wishes and celebration.",
     },
