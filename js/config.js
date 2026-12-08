@@ -108,7 +108,7 @@ window.WEDDING_CONFIG = {
     },
     {
       title: "Wedding Reception",
-      start: "2026-12-31T01:00:00+05:30", // TIME IS A PLACEHOLDER
+      start: "2026-12-31T13:00:00+05:30", // TIME IS A PLACEHOLDER
       venue: "Mar Athanasius Marthoma Auditorium & Convention Nagar, Ranni",
       description: "A happy feast showering joy, wishes and celebration.",
     },
